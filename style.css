@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Henny+Penny&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ruslan+Display&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+
+}
+html,body {
+    height:100%;
+}
+body {
+    font-family: poppins,sans-serif;
+    background:linear-gradient(135deg,#ffffff,rgb(195, 169, 215));
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.content-container {
+    max-width:700px;
+    padding:40px;
+}
+.todo-list-container {
+    background:linear-gradient(to bottom right,rgb(236, 187, 229),white);
+    padding:30px;
+    box-shadow:0px 2px 8px rgba(0,0,0,0.2);
+}
+
+.todo-list-container h2{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:15px;
+
+}
+
+.todo-list-container h3{
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+#todo-list{
+    list-style-type:none;
+    
+}
+.todo-item {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px;
+    background-color:white;
+    margin-bottom:10px;
+    border-radius:5px;
+    border-bottom:1px solid #ffffff;
+}
+
+.todo-item label{
+   flex-grow: 1;
+   margin-left:10px;
+}
+.todo-actions{
+    display:flex;
+    align-items:center;
+    
+}
+
+.icon {
+    width:20px;
+    height:20px;
+    margin-left:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+}
+
+.icon img{
+    width:100%;
+    height:100%;
+    object-fit: contain;
+}
+
+.todo-item.completed label {
+    text-decoration:line-through;
+    color:grey;
+}
+
+.add-todo-container {
+    display:flex;
+    margin-bottom:20px;
+}
+#new-todo {
+    flex-grow:1;
+    padding:10px 20px;
+    border-radius:5px;
+    font-size:16px;
+    border:1px solid #ccc;
+}
+#add-button {
+    padding:10px 20px;
+    margin-left:10px;
+    border-radius:5px;
+    border:none;
+    background-color:#cd2dc0;
+    color:white;
+    cursor: pointer;
+
+}
+#add-button:hover {
+    background-color:#e923d5;
+}
